@@ -1,0 +1,38 @@
+Invoice Number : #INVOICE26 Project Name :
+Date : November 7, 2025 Skyline Corporate Hub (SKILN_98452)
+From : To:
+Invoice No.: VEND/2025-26/045
+Invoice Date: 06-Oct-2025
+Delivery Note: DN/2025/334
+Place of Supply: Haryana (Code: 06)
+Reverse Charge: Not Applicable
+# litem name & description UoM Qty Rate GST% Amount
+Linear Work stations
+1 ~I'i 21200x600x750 mm nos. 290 8750 18 2456300
+I.- Shaped Work stations - 1500
+2 i= %600 mm x750 mm nos. 6 11500 18 66792
+3 &=5 120 degree workstations nos. 57 13500 18 744876
+4 Sy A Triangle shape work stations - 10S 21 10500 18 213444
+"WY: 1200x1050x750 mm
+5 Ik Cabin Table nos. 4 16000 18 70400
+<4’
+6 a Shelf on Wall nos. 4 3000 18 13200
+| =»
+7 ' V1 |ockers nos. 85 11500 18 1075250
+rrr
+
+>) priGuTSTAR Tax Invoice
+Invoice Number : #INVOICE26 Project Name :
+Date : November 7, 2025 Skyline Corporate Hub (SKILN_98452)
+# ltem name & description UoM Qty Rate GST% Amount
+/ AP, c:psuv oar
+18 4 CEILING SQM 910 932.48 0 18 033412.48
+19 Ia Metal grid Ceiling SQM 135 6011.01 0 18 892634.985
+Amount (w/o GST): 78000.00
+Discount: 500.00
+GST: 7800.00
+Total Amount : 73710.00
+Terms & Conditions
++ Payment due within 30 days of invoice date.
++ Please quote invoice humber and PO reference on all payments.
++ Interest @1.5% per month will be charged on overdue payments.
